@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=38&duration=2500&pause=1000&color=FFB000&center=true&vCenter=true&width=850&lines=Yohohoho!+Welcome+Aboard!;I'm+Channakeshava+S+G;Future+Cybersecurity+Engineer;Setting+Sail+Towards+My+Dreams!" />
+<!-- GRAND LINE HEADER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:001F3F,35:006994,70:00A6A6,100:001F3F&text=WELCOME%20TO%20THE%20GRAND%20LINE&fontSize=34&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=Channakeshava%20S%20G%20%7C%20Future%20Cybersecurity%20Engineer&descSize=17&descAlignY=60"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=30&duration=3000&pause=1000&color=FFB000&center=true&vCenter=true&width=800&lines=I'm+Channakeshava+S+G;A+Dreamer+Sailing+Through+Technology;Exploring+Cybersecurity+%26+AI;The+Adventure+Never+Ends!" />
 
 <br/>
 
-# ☠️ WELCOME TO MY GRAND LINE ☠️
+<img src="https://komarev.com/ghpvc/?username=channakeshavagangal234-oss&label=VISITORS&color=0077B6&style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/CREW-CHENNAKESHAWA'S%20CREW-8B0000?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/DEVIL%20FRUIT-CYBER%20CYBER%20NO%20MI-222222?style=for-the-badge"/>
-<img src="https://komarev.com/ghpvc/?username=channakeshavagangal234-oss&label=BOUNTY%20HUNTERS%20VISITED&color=8B0000&style=for-the-badge"/>
-
-### 🏴‍☠️ "My dream is to become the Pirate King of Cybersecurity!"
+### 🌊 "A person's dream never dies!"
 
 </div>
 
 ---
 
-## 🧑‍✈️ THE CAPTAIN'S PROFILE
+## 🏴‍☠️ THE CAPTAIN'S LOG
 
 <table>
 <tr>
@@ -24,28 +24,34 @@
 
 ### Hey, I'm Channakeshava S G!
 
-- 🎓 2nd-year Cybersecurity Engineering student.
-- 🔐 Exploring Ethical Hacking and Cybersecurity.
-- 💻 Java, Python and C programmer.
-- 🤖 Exploring AI and RAG-based applications.
-- 🚀 Building real-world software projects.
-- 🏆 Code Bharat 2.0 participant — IIIT Dharwad.
-- 🎯 Future Cybersecurity Engineer.
-- 🌏 Dream destination: Japan.
+🎓 Second-year Cybersecurity Engineering student.
 
-**My philosophy:** Keep learning, keep exploring, and never abandon your dreams!
+🔐 Exploring Cybersecurity, Ethical Hacking and Network Security.
+
+💻 Programming with Java, Python and C.
+
+🤖 Exploring Artificial Intelligence and RAG pipelines.
+
+🚀 Building real-world applications.
+
+🏆 Code Bharat 2.0 participant — IIIT Dharwad.
+
+🎯 Dream: Become a skilled Cybersecurity Engineer.
+
+🇯🇵 Future destination: Japan.
 
 </td>
 <td width="40%" align="center">
 
-<img src="https://img.shields.io/badge/WANTED-ALIVE-8B0000?style=for-the-badge&logo=skull&logoColor=white"/>
+<img src="https://img.shields.io/badge/CREW-CHANNakeshava-8B0000?style=for-the-badge"/>
 
 <br/><br/>
 
-### CHALLENGE ACCEPTED
+<img src="https://img.shields.io/badge/STATUS-EXPLORING%20THE%20GRAND%20LINE-0077B6?style=for-the-badge"/>
 
-**Current Mission:**  
-Master the world of technology!
+<br/><br/>
+
+<img src="https://img.shields.io/badge/DREAM-NEVER%20GIVE%20UP-DAA520?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -53,18 +59,18 @@ Master the world of technology!
 
 ---
 
-## 🍖 MY DEVIL FRUIT POWERS
+## ⚔️ MY DEVIL FRUIT ABILITIES
 
 <div align="center">
 
-| Power | Ability |
+| Ability | Power |
 |---|---|
-| ☕ Java | Object-Oriented Programming |
-| 🐍 Python | Programming & Automation |
-| ⚙️ C | Core Programming |
-| 🔐 Haki | Cybersecurity |
-| 🧠 Observation Haki | Problem Solving |
-| 💻 Armament Haki | Building Applications |
+| ☕ Programming Haki | Java |
+| 🐍 Python Power | Python |
+| ⚙️ Core Haki | C |
+| 🔐 Observation Haki | Cybersecurity |
+| 🛡️ Armament Haki | Network Security |
+| 🧠 Advanced Haki | Artificial Intelligence |
 
 ### My Tech Arsenal
 
@@ -76,9 +82,9 @@ Master the world of technology!
 
 ## 🚢 MY ADVENTURES — FEATURED PROJECTS
 
-### 🏟️ 1. ArenaX — The Sports Grand Line
+### 🏟️ ARENAX — THE SPORTS GRAND LINE
 
-A community-based sports platform where players can discover grounds, book facilities, participate in matches, and challenge other players.
+A community-based sports platform where players discover grounds, book facilities, participate in matches and challenge other players.
 
 - 🏏 Multi-sport facility discovery.
 - 📍 Ground and court booking.
@@ -88,9 +94,9 @@ A community-based sports platform where players can discover grounds, book facil
 
 [⚓ Explore ArenaX](https://github.com/channakeshavagangal234-oss/arenax)
 
-### 🇮🇳 2. KaushalSetu — Unproven Talent
+### 🇮🇳 KAUSHALSETU — UNPROVEN TALENT
 
-An offline-first skill verification platform that helps learners prove their real abilities and connect with opportunities.
+An offline-first skill verification platform that helps learners demonstrate their actual abilities and connect with opportunities.
 
 - 🧠 Adaptive skill assessments.
 - 🌐 English, Hindi and Kannada support.
@@ -100,33 +106,33 @@ An offline-first skill verification platform that helps learners prove their rea
 
 ---
 
-## 🏴‍☠️ MY GITHUB BOUNTY
+## 💰 MY GITHUB BOUNTY
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=channakeshavagangal234-oss&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFB000&icon_color=FF4500&text_color=FFFFFF&hide_border=true&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=channakeshavagangal234-oss&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=channakeshavagangal234-oss&layout=compact&theme=dark&bg_color=0D1117&title_color=FFB000&text_color=FFFFFF&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=channakeshavagangal234-oss&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🔥 MY PIRATE JOURNEY — CONTRIBUTION STREAK
+## 🔥 THE PIRATE'S CONTRIBUTION STREAK
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=channakeshavagangal234-oss&theme=dark&background=0D1117&ring=FF4500&fire=FFB000&currStreakLabel=FFB000&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=channakeshavagangal234-oss&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🗺️ EXPLORING THE GRAND LINE — CONTRIBUTION MAP
+## 🗺️ EXPLORING THE GRAND LINE — ACTIVITY MAP
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=channakeshavagangal234-oss&bg_color=0d1117&color=ffb000&line=ff4500&point=ffffff&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=channakeshavagangal234-oss&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -136,7 +142,7 @@ An offline-first skill verification platform that helps learners prove their rea
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=channakeshavagangal234-oss&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=channakeshavagangal234-oss&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4"/>
 
 </div>
 
@@ -147,31 +153,31 @@ An offline-first skill verification platform that helps learners prove their rea
 <div align="center">
 
 <a href="https://github.com/channakeshavagangal234-oss">
-<img src="https://img.shields.io/badge/GitHub-Join%20My%20Crew-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-JOIN%20MY%20CREW-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/channakeshava-s-g-130559381/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://www.instagram.com/itachi__06203/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
+<img src="https://img.shields.io/badge/Instagram-FOLLOW-E4405F?style=for-the-badge&logo=instagram"/>
 </a>
 
 <a href="mailto:channakeshavagangal234@gmail.com">
-<img src="https://img.shields.io/badge/Email-Send%20a%20Message-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Email-CONTACT-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
 </div>
 
 ---
 
-## 🌊 BEYOND THE SEA
+## 🍖 BEYOND THE GRAND LINE
 
-- 🍖 Anime lover — One Piece, Naruto and more.
+- 🏴‍☠️ One Piece and Naruto anime enthusiast.
 - 🎨 Sketching and creative design.
 - ✍️ Poetry and storytelling.
-- 🍳 Cooking and experimenting.
+- 🍳 Cooking and experimenting with recipes.
 - 🇯🇵 Learning Japanese.
 - 🤟 Exploring sign language.
 
@@ -181,10 +187,12 @@ An offline-first skill verification platform that helps learners prove their rea
 
 # ☠️ THE ADVENTURE NEVER ENDS ☠️
 
-### DREAM • EXPLORE • BUILD • CONQUER
+### DREAM BIG • EXPLORE MORE • BUILD SOMETHING GREAT
 
-**"A person's dream never dies!"**
+*"If you don't take risks, you can't create a future!"*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:8B0000,80:FF4500,100:000000&height=150&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,40:006994,75:00A6A6,100:001F3F&height=160&section=footer"/>
+
+**THANKS FOR VISITING MY PROFILE, NAKAMA! 🏴‍☠️**
 
 </div>
