@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=channakeshavagangal234-oss" alt="channakeshavagangal234-oss" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+<p align="left"> <a href="https://twitter.com/akira_06203" target="blank"><img src="https://img.shields.io/twitter/follow/akira_06203?logo=twitter&style=for-the-badge" alt="akira_06203" /></a> </p>
 
 - 🔭 I’m currently working on [Community Based projext](gh repo clone channakeshavagangal234-oss/arenax)
 
@@ -19,6 +19,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://twitter.com/akira_06203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="akira_06203" height="30" width="40" /></a>
 <a href="https://fb.com/channakeshava s g" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="channakeshava s g" height="30" width="40" /></a>
 <a href="https://instagram.com/itachi_06203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itachi_06203" height="30" width="40" /></a>
 </p>
