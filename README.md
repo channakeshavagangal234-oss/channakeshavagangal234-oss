@@ -2,7 +2,7 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...ArenaX, 
+- 🔭 I’m currently working on ...community based project 
 - 🌱 I’m currently learning ...New language, Generative Ai
 - 👯 I’m looking to collaborate on ...To Build Ai 
 - 🤔 I’m looking for help with ...
