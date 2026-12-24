@@ -1,34 +1,91 @@
-<h1 align="center">Hi 👋, I'm Channakeshava S G</h1>
-<h3 align="center">Exploring Cybersecurity, Building Solutions, Creating Impact.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=channakeshavagangal234-oss&label=Profile%20views&color=0e75b6&style=flat" alt="channakeshavagangal234-oss" /> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=FF3B3B&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Channakeshava+S+G;Cybersecurity+Enthusiast;Developer+%7C+Problem+Solver;Building+Ideas+Into+Reality" alt="Typing SVG" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=channakeshavagangal234-oss" alt="channakeshavagangal234-oss" /></a> </p>
+<br/>
 
-<p align="left"> <a href="https://twitter.com/akira_06203" target="blank"><img src="https://img.shields.io/twitter/follow/akira_06203?logo=twitter&style=for-the-badge" alt="akira_06203" /></a> </p>
+<img src="https://img.shields.io/badge/CYBERSECURITY-RED%20TEAM-8B0000?style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/BUILD-LEARN-000000?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/ANIME-INSPIRED-6A0DAD?style=for-the-badge&logo=crunchyroll&logoColor=white" />
 
-- 🔭 I’m currently working on [Community Based projext](gh repo clone channakeshavagangal234-oss/arenax)
+<br/><br/>
 
-- 🌱 I’m currently learning **Frame Work**
+### 「The future belongs to those who build it.」
 
-- 💬 Ask me about **### 👨‍💻 About Me I'm Channakeshava S G, a second-year Cybersecurity Engineering student passionate about technology, digital security, and problem-solving. - 🔐 Aspiring Cybersecurity Engineer and Cyber Analyst. - 💻 Programming in Java, Python, and C. - 🛡️ Interested in Ethical Hacking, Network Security, and Digital Forensics. - 🤖 Exploring Artificial Intelligence, RAG pipelines, and software development. - 🚀 Building real-world projects like ArenaX and KaushalSetu. - 🏆 Participated in Code Bharat 2.0 at IIIT Dharwad. - 🌱 Constantly learning, experimenting, and improving my technical skills. - 🎯 Goal: To contribute to a safer digital world through innovation and cybersecurity. Beyond technology, I enjoy sketching, cooking, anime, poetry, and exploring new languages. I believe creativity and logical thinking together can turn ideas into meaningful solutions. **My motto:** Learn continuously. Think creatively. Build fearlessly. Secure intelligently. 🔐**
+<img src="https://komarev.com/ghpvc/?username=channakeshavagangal234-oss&label=PROFILE%20VIEWS&color=8B0000&style=for-the-badge" />
 
-- 📫 How to reach me **channakeshavagangal234@gmail.com**
+</div>
 
-- ⚡ Fun fact **🎨 I'm a creative soul with a cybersecurity mindset! I love switching between coding, sketching, writing poetry, watching anime, and exploring new languages. I'm curious about how things work and enjoy turning imaginative ideas into real-world projects. 🚀**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/akira_06203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="akira_06203" height="30" width="40" /></a>
-<a href="https://fb.com/channakeshava s g" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="channakeshava s g" height="30" width="40" /></a>
-<a href="https://instagram.com/itachi_06203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itachi_06203" height="30" width="40" /></a>
-</p>
+## 🧑‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+Hey! I'm **Channakeshava S G**, a second-year Cybersecurity Engineering student passionate about technology, cybersecurity, and building meaningful applications.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=channakeshavagangal234-oss&show_icons=true&locale=en&layout=compact" alt="channakeshavagangal234-oss" /></p>
+- 🔐 Interested in **Cybersecurity, Ethical Hacking, Network Security & Digital Forensics**.
+- 💻 Currently learning and improving my programming skills.
+- 🚀 Building projects that solve real-world problems.
+- 🤖 Exploring Artificial Intelligence, RAG pipelines, and intelligent applications.
+- 🏆 Participated in **Code Bharat 2.0 at IIIT Dharwad**.
+- 🎯 Career goal: Become a skilled Cybersecurity Engineer.
+- 🎨 Outside tech: Anime, sketching, cooking, poetry, and animation.
+- 🌏 Learning Japanese and sign language.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=channakeshavagangal234-oss&show_icons=true&locale=en" alt="channakeshavagangal234-oss" /></p>
+> I believe skills are built through curiosity, consistency, experimentation, and never giving up.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=channakeshavagangal234-oss&" alt="channakeshavagangal234-oss" /></p>
+---
+
+## ⚔️ My Tech Arsenal
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,c&theme=dark" />
+
+### Areas of Interest
+
+<img src="https://img.shields.io/badge/Cybersecurity-8B0000?style=for-the-badge&logo=hackthebox&logoColor=white" />
+<img src="https://img.shields.io/badge/Ethical_Hacking-111111?style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/Artificial_Intelligence-6A0DAD?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Network_Security-003366?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Digital_Forensics-222222?style=for-the-badge&logo=linux&logoColor=white" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🏟️ ArenaX — Community Sports Platform
+
+A community-driven sports platform designed to help players discover sports facilities, check availability, book grounds and courts, and challenge other players.
+
+**Highlights:**
+- Multi-sport facility discovery and booking.
+- Player profiles and sports interests.
+- Community challenges and matches.
+- Facility-owner and player workflows.
+
+**Repository:** [ArenaX](https://github.com/channakeshavagangal234-oss/arenax)
+
+### 🇮🇳 KaushalSetu — Unproven Talent
+
+An offline-first skill verification platform focused on helping learners demonstrate their actual abilities instead of being judged only by academic qualifications.
+
+**Highlights:**
+- Skill-based adaptive assessments.
+- Multilingual learning experience.
+- Personalized learning roadmaps.
+- Cryptographically verifiable Skill Passport.
+- Recruiter-focused talent discovery.
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=channakeshavagangal234-oss&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=channakeshavagangal234-oss&layout=compact
